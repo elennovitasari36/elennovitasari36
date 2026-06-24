@@ -1,8 +1,7 @@
 <h1 align="center">Hi there, I'm Elen Novita Sari! 👋</h1>
 
 <p align="center">
-  🎓 Information Systems Student <br>
-  🌱 Learning one step at a time
+Information Systems Student • Learning one step at a time 🌱
 </p>
 
 ---
