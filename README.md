@@ -1,47 +1,33 @@
-<h1 align="center">Hi there! 👋 I'm Elen Novita Sari</h1>
+<h1 align="center">Hi there, I'm Elen Novita Sari! 👋</h1>
 
 <p align="center">
   🎓 Information Systems Student <br>
-  🌱 Always Learning and Growing
+  🌱 Learning one step at a time
 </p>
 
 ---
 
 ## 🌷 About Me
 
-- 🎓 I'm an undergraduate Information Systems student at Bina Sarana Global Institute of Technology and Business.
+- 🎓 I'm currently an Information Systems student at Bina Sarana Global Institute of Technology and Business.
+- 🌱 I'm currently learning web development and database management.
+- 💻 I'm learning web development through academic projects.
 - 📊 I'm interested in Data Analytics and Human Resources.
-- 🌱 I'm currently learning web development, databases, and Git/GitHub.
-- 💡 I enjoy learning new things and improving my skills through academic projects and organizational activities.
-- 🤝 I enjoy collaborating with others and always strive to do my best in every opportunity.
+- 🤝 I enjoy working in a team and continuously improving my knowledge and skills.
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Skills & Tools
 
-### Technical Skills
-- HTML
-- CSS
-- PHP
-- MySQL
-- Microsoft Office
-- Google Workspace
-- SPSS
-- Canva
-
-### Soft Skills
-- Analytical Thinking
-- Communication
-- Teamwork
-- Time Management
-- Attention to Detail
+- **Languages:** HTML, CSS, PHP, SQL
+- **Tools:** MySQL, GitHub, Microsoft Office, Google Workspace, Canva, SPSS
+- **Soft Skills:** Analytical Thinking, Communication, Teamwork, Time Management, Attention to Detail
 
 ---
 
 ## 📚 Currently Learning
 
 - CodeIgniter
-- Git & GitHub
 - Machine Learning
 
 ---
@@ -54,25 +40,20 @@
 
 ---
 
-## 📫 Contact Me
+## 📫 Connect with Me
 
-📧 **Email**  
-**elennovitasari09@gmail.com**
-
-💼 **LinkedIn**  
-https://www.linkedin.com/in/elen-novita-sari-26a81a418
-
-🐱 **GitHub**  
-https://github.com/elennovitasari36
+- 📧 **Email:** elennovitasari09@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/elen-novita-sari-26a81a418
+- 🐱 **GitHub:** https://github.com/elennovitasari36
 
 ---
 
 ## ✨ Quote
 
-> *"Success comes from continuous learning, consistency, and the willingness to grow."*
+> *"Every small step is a step toward becoming better."*
 
 ---
 
 <p align="center">
-Thank you for visiting my profile! 😊
+  Thank you for visiting my GitHub profile! 😊
 </p>
