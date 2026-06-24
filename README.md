@@ -24,13 +24,6 @@ Information Systems Student • Learning one step at a time 🌱
 
 ---
 
-## 📚 Currently Learning
-
-- CodeIgniter
-- Machine Learning
-
----
-
 ## 🎯 Interests
 
 - 📈 Data Analytics
